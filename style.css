@@ -24,6 +24,6 @@ body {
     gap: 20px;
 }
 
-#score, #lives {
+#score, #lives, #level {
     font-size: 24px;
 }
